@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color palette and customizing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            clifford: '#da373d',
+            primary: "#F54927",
+            "tertiary-color": "#!E!F!E6",
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="m-5">
+    <button class="bg-green-500 text-white px-2 py-4 rounded-md font-semibold hover:bg-blue-600 mb-5 ">Default Green Button</button>
+
+    <div class="bg-primary  text-white px-2 py-4 rounded-md font-semibold hover:bg-blue-600 mb-5 "><button>Updated Button</button></div>
+    
+</body>
+</html>
